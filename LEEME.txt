@@ -1,0 +1,30 @@
+INSTALAR EN TERMUX
+  termux-setup-storage            (acepta el permiso)
+  pkg update -y && pkg install -y python unzip
+  cp ~/storage/downloads/anticode.zip ~/
+  cd ~ && unzip -o anticode.zip && cd anticode && bash install.sh
+  anticode
+ARCHIVOS: se guardan en Descargas/antiCode (cambiar: /carpeta RUTA)
+Dentro de antiCode:  /key   (pega tu clave de SEA-LION)   /help
+
+CARPETAS DEL TELEFONO:  /add-dir ~/storage/downloads
+SKILLS:  ~/.anticode/skills/NOMBRE/SKILL.md
+MCP:     ~/.anticode/mcp.json  (servidores por stdio; luego /mcp reload)
+NIVELES: la API solo activa o desactiva el pensamiento. bajo = sin pensar;
+         medio, alto y maximo piensan con mas tokens e instrucciones mas exigentes.
+LIMITE:  10 solicitudes por minuto (antiCode espera solo).
+
+El limite de 10 por minuto es solo de SEA-LION.
+
+TOKENS: debajo de la caja de texto. Con ~ delante es un calculo aproximado.
+
+/model muestra solo los autos:
+  auto          detecta la tarea y usa cualquier proveedor sin clave
+  auto-kilo     ◆ solo Kilo (200 solicitudes/hora)
+  auto-ovh      ▲ solo OVHcloud (2 por minuto por modelo)
+  auto-sealion  ● solo SEA-LION (necesita /key)
+  auto-horde    ■ solo AI Horde (lento, respuestas cortas)
+Debajo de cada respuesta salen el logo y el modelo que contesto.
+CLASIFICADORES de auto (no escriben codigo): HAL-X, AI SENSE, classifier.dev, Tanod.
+Reciben los primeros 400 caracteres de tu pedido. Si no responden, se usan palabras clave.
+Todos son servicios de terceros: no envies claves ni datos privados.
