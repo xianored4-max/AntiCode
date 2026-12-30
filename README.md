@@ -1,5 +1,9 @@
 # antiCode
 
+<p align="center">
+  <img src="logo.png" alt="antiCode" width="420">
+</p>
+
 antiCode es un agente de programación escrito en Python para la terminal de Android mediante Termux. La versión incluida es la 4.0.1 y usa principalmente la biblioteca estándar de Python. Su propósito es reunir en una misma conversación el pedido del usuario, la inspección del proyecto, la creación de un plan, la ejecución de herramientas y la comprobación del trabajo. Así reduce el cambio entre chat, editor, terminal y gestor de archivos en tareas pequeñas o medianas. Está pensado para trabajar desde un teléfono o una tableta y guardar el proyecto en una carpeta accesible desde el almacenamiento del dispositivo.
 
 Para empezar se instala con `install.sh` y se abre con `anticode` o `antiCode`. Termux proporciona el entorno de terminal. Al iniciar, antiCode puede pedir el nombre de una carpeta de trabajo y guardarla dentro de Descargas/antiCode si existe permiso de almacenamiento. `/add-dir` añade una carpeta permitida, `/cd` entra en ella y `/carpeta` cambia el destino de los archivos. Una línea que empieza con `!` se ejecuta directamente en la shell, mientras que los pedidos normales pasan al modelo.
