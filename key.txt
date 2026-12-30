@@ -1,2 +1,0 @@
-# Pega tu API key de SEA-LION en la linea de abajo y guarda.
-# No compartas este archivo.
